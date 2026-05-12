@@ -1,0 +1,2 @@
+2026-05-11 18:27:32.126105 - Error cliente: Email inválido
+2026-05-11 18:27:32.127870 - Error al confirmar reserva: Duración inválida
